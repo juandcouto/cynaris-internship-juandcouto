@@ -1,0 +1,13 @@
+
+spacy
+medspacy
+scispacy
+pandas
+numpy
+pydantic
+scikit-learn
+matplotlib
+seaborn
+jupyter
+pytest
+python-dotenv
